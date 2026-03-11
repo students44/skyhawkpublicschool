@@ -1,0 +1,7 @@
+[2026-02-22T19:12:28.105Z] Received registration request
+[2026-02-22T19:12:28.111Z] Registering user: test@test.com
+[2026-02-22T19:12:28.112Z] Connecting to DB...
+[2026-02-22T19:12:28.136Z] Detailed Registration Error: querySrv ECONNREFUSED _mongodb._tcp.skyhawkpublicschool.i1dzdeb.mongodb.net
+Stack: Error: querySrv ECONNREFUSED _mongodb._tcp.skyhawkpublicschool.i1dzdeb.mongodb.net
+    at QueryReqWrap.onresolve [as oncomplete] (node:internal/dns/promises:294:17)
+    at QueryReqWrap.callbackTrampoline (node:internal/async_hooks:130:17)

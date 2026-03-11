@@ -1,0 +1,7 @@
+skyhawkpublic school
+username: muneebtech005_db_user
+password: xMpChBhiKLek7ydi
+
+databaseuri: mongodb+srv://muneebtech005_db_user:xMpChBhiKLek7ydi@skyhawkpublicschool.i1dzdeb.mongodb.net/
+
+mongodb+srv://muneebtech005_db_user:<db_password>@skyhawkpublicschool.i1dzdeb.mongodb.net/
